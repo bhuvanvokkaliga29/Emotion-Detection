@@ -1,6 +1,12 @@
 Facial Emotion Recognition using OpenCV and DeepFace
 Overview
 This project implements real-time facial emotion recognition using a webcam feed. It uses OpenCV for video capture and basic face detection (optional) and the DeepFace library for facial emotion analysis leveraging state-of-the-art deep learning models.
+
+Linkdin:https://www.linkedin.com/in/bhuvan-gowda-h-k-4ba8b5318
+
+GitHub : https://github.com/bhuvanvokkaliga29
+
+
 ![WhatsApp Image 2025-11-05 at 15 05 09_2ca5ef91](https://github.com/user-attachments/assets/1324c2c2-e18a-41e8-a42d-c15bed8d8cce)
 
 The system can detect seven primary human emotions:
